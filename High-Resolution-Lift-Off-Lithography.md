@@ -31,7 +31,7 @@ Wait > 10 minutes
      - **Recipe**: Program L
      - **1st Spin Speed**: 500 RPM
      - **1st Spin Time**: 5 seconds
-     - **2nd Spin Speed**: 15 SCCM nitrogen
+     - **2nd Spin Speed**: 3200 RPM
      - **2nd Spin Time**: 40 seconds
      - **2nd Spin Acceleration**: 8 A.U (1088 RPM)
      - **Tool**: Laurell Spinner WS-400/500B
