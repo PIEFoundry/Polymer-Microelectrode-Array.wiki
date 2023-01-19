@@ -107,4 +107,4 @@ Wait > 10 minutes
 
 9. Inspect
    - Check feature marks, alignment marks under microscope with yellow light filter
-
+   - Check resist thickness, should be 1.1-1.3 microns
