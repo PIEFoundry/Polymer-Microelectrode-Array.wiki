@@ -27,7 +27,7 @@ Wait > 10 minutes
 3. Photoresist spin (AZ 5214)
    - Spin AZ 5214 photoresist to a thickness of ~1.2 microns
    - <u>Use at least three dummy spins</u>
-   - Place the wafer in the spinner using the wafer centering tool. Deposit 3 mL of resist in the center of the wafer from pre-prepared syringe.
+   - Place the wafer in the spinner using the wafer centering tool. Deposit 2.5 mL of resist in the center of the wafer from pre-prepared 3 mL syringe.
      - **Recipe**: Program L
      - **1st Spin Speed**: 500 RPM
      - **1st Spin Time**: 5 seconds
