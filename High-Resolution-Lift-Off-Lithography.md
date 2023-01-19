@@ -50,7 +50,6 @@ Wait > 10 minutes
    - Set timer to 3.5 s → 42 mJ/cm^2 (measured i-line 365 nm)
    - Expose under hard contact
    - No o-ring
-   - Make sure to clean mask and wafer of particulates with N2 gun prior to contact. 
      - **Exposure Dose**: 42 mJ/cm^22
      - **Time (typ.)**: 3.5 s
      - **Intensity (typ.)**: 12.5 mW/cm^2
