@@ -1,5 +1,3 @@
-# Parylene MEA Fabrication
-
 This page documents the typical microfabrication steps used to build most PIE Foundry Parylene C -based Microelectrode Arrays. Current as of: 2023/1/18
 ***
 <details><summary>
