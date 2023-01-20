@@ -74,6 +74,7 @@ Allow wafers to bake for > 15 minutes.
      - Raise mask
      - Turn OFF substrate vacuum; Turn OFF ball lock
 </details>
+
 7. Post Exposure Bake
    - Bake the wafer on hotplate for 1 minute @ 90 °C Confirm temperature with IR gun. Typically requires setting hot plate at 98°C.
    - Wafer should be placed in the center of the hot plate with the flat facing forward. Use heat shield around hot plate. 
