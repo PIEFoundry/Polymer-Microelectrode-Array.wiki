@@ -1,6 +1,3 @@
-1. a
-1. a
-
 1. Clean Parylene coated wafers
    - Solvent clean wafers in sequential baths of room temperature acetone, isopropanol, and DI water. Blow dry. Solvent clean may be skipped if the wafer was cleaned recently as the final step from a previous process.
 
