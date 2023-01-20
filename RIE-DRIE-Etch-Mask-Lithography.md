@@ -62,16 +62,31 @@ Allow wafers to bake for > 15 minutes.
      - Clean wafer with nitrogen
      - Turn ON nitrogen purge
      - Lower mask
-     - Raise wafer till flush with mask
-     - Turn OFF substrate vacuum
-     - Turn ON hard contact
-     - Turn OFF nitrogen purge
-     - Wait ~30 seconds; you should see clear Newton rings at the interface of the wafer and mask. 
+     - Raise wafer till flush with mask (check with microscope, 2nd objective lens)
+     - Turn ON ball lock
+     - Lower sensitivity of the z-axis adjust to < 20 mA, then lower wafer slightly so it no longer contacts mask
+     - Moving back and forth between left and right alignment marks, align the angle (theta) of the mask and wafer. 
+     - Once wafer and mask are aligned in theta, ensure X and Y coordinates are aligned. 
+     - Once satisfied, raise the wafer to contact, confirm alignment has not drifted. 
      - Expose
-     - Turn ON nitrogen purge and wait ~30 seconds
-     - Turn OFF hard contact
-     - Turn ON substrate vacuum
-     - Lower wafer chuck
+     - Lower wafer until no longer in contact
+     - Raise sensitivity back to 25 mA, lower wafer fully
      - Raise mask
-     - Turn OFF substrate vacuum
+     - Turn OFF substrate vacuum; Turn OFF ball lock
 </details>
+7. Post Exposure Bake
+   - Bake the wafer on hotplate for 1 minute @ 90 °C Confirm temperature with IR gun. Typically requires setting hot plate at 98°C.
+   - Wafer should be placed in the center of the hot plate with the flat facing forward. Use heat shield around hot plate. 
+     - **Time**: 1 minute
+     - **Temperature**: 90°C
+     - **Tool**: Lithography hood hotplate
+8. Develop
+   - Develop in bath of 726 MIF (undiluted) for 75 seconds with mild agitation
+   - A single bath should be able to process 6 wafers
+   - *Important*: Time may fluctuate with mask design, you will need to watch for your features to develop by eye and calibrate for different processes. 
+   - Rinse in DI >3x times
+   - Dispose of used developer in designated waste bottle in acid/base hood
+
+9. Inspect
+   - Check feature marks, alignment marks under microscope with yellow light filter
+   - Check resist thickness, should be 14-15 microns
