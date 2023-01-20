@@ -14,7 +14,7 @@ This page documents the typical microfabrication steps used to build most PIE Fo
    - Or on a hotplate at similar temperature for at least 3 minutes. 
      - **Tool**: Cascade Tek or Lindberg Blue vacuum oven
 3. Parylene C Deposition
-   - Deposit a 10 micron thick layer of Parylene C on to wafers. See Parylene C Deposition Protocol. 
+   - Deposit a 10 micron thick layer of Parylene C on to wafers. [See Parylene C Deposition Protocol](https://github.com/PIEFoundry/Microfabrication/wiki/Parylene-Chemical-Vapor-Deposition). 
 4. Thermal Anneal
    - Vacuum anneal Parylene C coated wafers
      - **Time**: 4 hour
@@ -35,7 +35,7 @@ This page documents the typical microfabrication steps used to build most PIE Fo
 </summary>
 
 6. Image Reversal Lithography
-   - Prepare an image reversal photoresist mask of the electrodes, traces and contact pads. See lithography protocol. 
+   - Prepare an image reversal photoresist mask of the electrodes, traces and contact pads. [See lithography protocol](https://github.com/PIEFoundry/Microfabrication/wiki/High-Resolution-Lift-Off-Lithography). 
    - Confirm thickness of photoresist with profilometer. Target is 1.1+- 0.1 micron. 
 7. Oxygen Plasma
    - Expose wafers to oxygen plasma
@@ -50,7 +50,7 @@ This page documents the typical microfabrication steps used to build most PIE Fo
    - Typical stack is Ti/Au/Pt; 20/155/25 nm at 2-3 angstroms/second
      - **Tool**: CHA Mark 50 Evaporator
 9. Lift-Off
-   - Lift-off excess metals to define pattern. 
+   - Lift-off excess metals to define pattern. [See lift-off protocol](https://github.com/PIEFoundry/Microfabrication/wiki/Metal-Lift-Off-on-Parylene-C).
 </details>
 <details><summary>
 <H3>Insulation Parylene C Layer</H3>
@@ -65,9 +65,9 @@ This page documents the typical microfabrication steps used to build most PIE Fo
      - **Flow**: 30 SCCM O2
      - **Tool**: YES Asher
 11. Silanization
-   - Silanize Pt surface of metal layer prior to insulation coating. See A-174 Silanization Protocol. 
+   - Silanize Pt surface of metal layer prior to insulation coating. [See A-174 Silanization Protocol](https://github.com/PIEFoundry/Microfabrication/wiki/A-174-Adhesion-Promotor-Treatment). 
 12. Parylene C Deposition
-   - Deposit a 10 micron thick layer of Parylene C on to wafers. See Parylene C Deposition Protocol. 
+   - Deposit a 10 micron thick layer of Parylene C on to wafers. [See Parylene C Deposition Protocol](https://github.com/PIEFoundry/Microfabrication/wiki/Parylene-Chemical-Vapor-Deposition). 
 13. Thermal anneal
    - Vacuum anneal Parylene C coated wafers
      - **Time**: 4 hour
@@ -80,7 +80,7 @@ This page documents the typical microfabrication steps used to build most PIE Fo
 </summary>
 
 14. Etch Mask
-   - Prepare a photoresist etch mask, approx. 15 um thick, defining the outline of the MEA. See Etch Mask Protocol. 
+   - Prepare a photoresist etch mask, approx. 15 um thick, defining the outline of the MEA. [See Etch Mask Protocol](https://github.com/PIEFoundry/Microfabrication/wiki/RIE-Etch-Mask-Lithography). 
 15. RIE Etch
    - Etch approx. 10 microns of Parylene C using O2 RIE. Etch depth should match first Parylene C layer thickness. 
      - **Time**: Approx. 60 minutes 
@@ -106,7 +106,7 @@ This page documents the typical microfabrication steps used to build most PIE Fo
 </summary>
 
 18. Etch Mask
-   - Prepare a photoresist etch mask, approx. 15 um thick, defining the outline of the MEA, and the openings over the electrodes and contact pads. See Etch Mask Protocol. 
+   - Prepare a photoresist etch mask, approx. 15 um thick, defining the outline of the MEA, and the openings over the electrodes and contact pads. [See Etch Mask Protocol](https://github.com/PIEFoundry/Microfabrication/wiki/RIE-Etch-Mask-Lithography). 
 19. RIE Etch
    - Etch approx. 10 microns of Parylene C using O2 RIE. Etch depth should match second Parylene C layer thickness. 
      - **Time**: Approx. 60 minutes 
