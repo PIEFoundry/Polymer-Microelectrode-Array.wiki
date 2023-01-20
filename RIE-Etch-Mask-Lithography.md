@@ -31,7 +31,7 @@ Allow wafers to bake for > 15 minutes.
      - **2nd Spin Time**: 45 seconds
      - **2nd Spin Acceleration**: 8 A.U (1088 RPM)
      - **Tool**: Laurell Spinner WS-400/500B
-4. Edge bead removal: See EBR protocol
+4. Edge bead removal: [See EBR protocol.](https://github.com/PIEFoundry/Microfabrication/wiki/Edge-Bead-Removal)
 
 5. Softbake
    - Bake the wafer on hotplate for 3 minute @ 110 °C Confirm temperature with IR gun. Typically requires setting hot plate at 119 °C.
