@@ -50,6 +50,13 @@ Allow wafers to bake for > 15 minutes.
      - **Intensity (typ.)**: 10 mW/cm^2
      - **Mode**: Soft Contact
      - **Tool**: OAI Mask Aligner Series 200
+   - Alternative exposure using Heidelberg Direct Write Laser 66+ tool
+     - **Laser Power**: 230 mW
+     - **Intensity**: 100%
+     - **Filter**: 100%
+     - **Exposure Count**: 2
+     - **Focus Offset**: 0%
+     - **Tool**: Heidelberg DWL 66+
 <details><summary>
 <b>Detailed steps for soft contact with alignment</b>
 </summary>
@@ -83,6 +90,7 @@ Allow wafers to bake for > 15 minutes.
      - **Tool**: Lithography hood hotplate
 8. Develop
    - Develop in bath of 726 MIF (undiluted) for 75 seconds with mild agitation
+     - For DWL 66+ exposure allow up to 120 seconds with mild agitation
    - A single bath should be able to process 6 wafers
    - *Important*: Time may fluctuate with mask design, you will need to watch for your features to develop by eye and calibrate for different processes. 
    - Rinse in DI >3x times
