@@ -125,7 +125,7 @@ This page documents the microlithography process used in standard PIE Foundry mu
 19. Strip Mask
    - Strip photoresist mask in sequential baths of acetone (2-5 minutes), isopropanol (2-5 minutes), soak in DI water
 20. Release MEAs
-   - Slowly peel MEAs off wafer while submerged in water using tweezers. 
+   - Slowly release MEAs off wafer while submerged in deionized water. Avoid tugging or directly pulling on MEAs directly. Use fine tweezer or needle to separate Parylene C from wafer in region away from electrodes and contacts. Allow water to flow in underneath polymer
 
 </details>
 <details><summary>
