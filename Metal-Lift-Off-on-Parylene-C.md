@@ -1,7 +1,7 @@
 **PPE**: Conduct lift-off only in fume hoods with sash lowered. Wafers should be lowered/raised from solvent baths using wafer dippers only. Cleanroom gloves and goggles required. Thick solvent gloves recommended.
 ***
 <details><summary>
-<b>Lift-off protocol for Ti/Au/Pt stack</b>
+<b>Lift-off protocol for Ti/Pt/Au/Pt stack</b>
 </summary>
 
 1. Overnight acetone soak
