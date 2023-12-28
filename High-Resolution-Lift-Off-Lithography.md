@@ -31,10 +31,11 @@ Wait > 10 minutes
      - **Recipe**: Program L
      - **1st Spin Speed**: 500 RPM
      - **1st Spin Time**: 5 seconds
-     - **2nd Spin Speed**: 3200 RPM
+     - **2nd Spin Speed**: 4200 RPM
      - **2nd Spin Time**: 40 seconds
      - **2nd Spin Acceleration**: 8 A.U (1088 RPM)
      - **Tool**: Laurell Spinner WS-400/500B
+   - Note: Spin speed may need to be varied between 3000-4500 RPM depending on Parylene C surface adhesion; Calibrate recipe based on thickness measurement of resist. 
 
 4. Softbake
    - Bake the wafer on hotplate for 1 minute @ 110 °C Confirm temperature with IR gun. Typically requires setting hot plate at 119 °C.
@@ -47,11 +48,11 @@ Wait > 10 minutes
 5. First Exposure
    - Set UV lamp; clean chuck and mask holder; place mask in holder using mask holder vacuum and clips.
    - Set lamp to 12.5 mW/cm^2 
-   - Set timer to 3.5 s → 42 mJ/cm^2 (measured i-line 365 nm)
+   - Set timer to 3.4 s → 42 mJ/cm^2 (measured i-line 365 nm)
    - Expose under hard contact
    - No o-ring
      - **Exposure Dose**: 42 mJ/cm^22
-     - **Time (typ.)**: 3.5 s
+     - **Time (typ.)**: 3.4 s
      - **Intensity (typ.)**: 12.5 mW/cm^2
      - **Mode**: Hard Contact
      - **Tool**: OAI Mask Aligner Series 200
